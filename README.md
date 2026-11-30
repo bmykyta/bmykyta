@@ -10,8 +10,8 @@
 
 My name is _Mykyta_, I'm as a PHP Software Engineer.
 <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="40" /><br/>
-Currently, the weather in Kyiv is: ___-3°C, feels like -3°C, clear sky___.<br>
-Today, the sun rises at **07:34** and sets at **15:58**.
+Currently, the weather in Kyiv is: ___-7°C, feels like -7°C, few clouds___.<br>
+Today, the sun rises at **07:36** and sets at **15:57**.
 
 ### Things I code with :man_technologist:
 <p>
@@ -51,5 +51,5 @@ Today, the sun rises at **07:34** and sets at **15:58**.
 ------------
 <p align="center">
     This <i>README</i> file is generated <b>every 3 hours</b>!<br/>
-    Last refresh: Monday 30 November at 09:28<br/>
+    Last refresh: Tuesday 1 December at 00:13<br/>
 </p>
